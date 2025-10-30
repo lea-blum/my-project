@@ -1,0 +1,38 @@
+## קבצים זמניים והגדרות אישיות
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## תיקיות קומפילציה
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+x64/
+x86/
+[Aa][Rr][Mm]/
+build/
+
+## קבצים של Visual Studio
+.vs/
+*.vcxproj.*
+*.dbmdl
+*.log
+*.pdb
+*.cache
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+## קבצים כלליים
+*.ncb
+*.sbr
+*.scc
+*.vssscc
+*.vspscc
